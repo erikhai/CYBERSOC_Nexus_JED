@@ -1,6 +1,6 @@
-# CYBERSOC Nexus
+# CYBERSOC NexusJED
 
-An extension platform for the Sydney University Cyber Security Society's semesterly Capture The Flag (CTF) events.
+An extension platform for the Sydney University Cyber Security Society's semesterly Capture The Flag (CTF) events. Huge thanks to Jerry Vu (https://www.linkedin.com/in/jerry-cuong-vu/) who worked with me to develop this solution before our CTF.
 
 ## Overview
 
